@@ -4,7 +4,7 @@ Bozarou est un doudou qui raconte des histoires aux enfants de 3 à 6 ans pendan
 
 **Voir le prototype :** https://sarahbayach.github.io/Bozarou/
 
-**Version Figma :** https://www.figma.com/design/QQCa09CX1WIIBxYQJpjQaq/Bozarou-%E2%80%93-Prototype (cliquer sur ▶ pour lancer le prototype)
+**Version Figma :** https://www.figma.com/proto/QQCa09CX1WIIBxYQJpjQaq/Bozarou-%E2%80%93-Prototype?node-id=1-646&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2&show-proto-sidebar=1
 
 Projet réalisé dans le cadre de l'UE Conception de l'interaction (M1 Sciences Cognitives, IDMC, Université de Lorraine, 2026-2027), thème « IA et Culture ».
 Groupe 5 : Sarah Bayach, Majda Fatihi, Hatice Inciroglu, Feriel Triki.
